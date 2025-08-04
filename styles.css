@@ -1,0 +1,136 @@
+/*Mobile first*/
+* {
+  box-sizing: border-box;
+}
+body{
+  background-color: hsl(214, 17%, 92%);
+  font-family: "Barlow Semi Condensed";
+}
+p{
+  font-size: 13px;
+}
+.profile-card{
+  width: 90%;
+  margin: 30px auto;
+  border-radius: 15px;
+  padding-bottom: 30px;
+  padding-top: 25px;
+}
+.profile-card .profile{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.profile p.name{
+  margin: 0;
+  align-self: center;
+  font-weight: 500;
+}
+.profile p.verified{
+  position: absolute;
+  margin-top: 50px;
+  margin-left: 97px;
+}
+.testimonial-img{
+  border-radius: 50%;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+.testimonial-header{
+  margin-left: 20px;
+  font-weight: 600;
+  /*text-align: center;*/
+}
+.testimony{
+  margin-left: 20px;
+  font-weight: 500;
+  /*text-align: center;*/
+  margin-right: 60px;
+}
+.daniel{
+  background-color: hsl(263, 55%, 52%);
+  color: hsl(260, 100%, 95%);
+}
+.daniel img{
+  border: 3px solid hsl(264, 82%, 80%);
+}
+.jonathan{
+  background-color: hsl(217, 19%, 35%);
+  color: hsl(0, 0%, 100%);
+}
+.jonathan .verified{
+  color: hsl(224, 10%, 45%);
+}
+.jonathan img{
+  border: 3px solid  hsl(217, 19%, 35%);
+}
+.jeanette{
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(219, 29%, 14%);
+}
+.jeanette .testimony{
+  color: hsl(224, 10%, 45%);
+}
+.jeanette .verified{
+  color: hsl(224, 10%, 45%);
+}
+.jeanette img{
+  border: 3px solid hsl(0, 0%, 100%);
+}
+.patrick{
+  background-color: hsl(219, 29%, 14%);
+  color: hsl(0, 0%, 100%);
+}
+.patrick img{
+  border: 3px solid hsl(263, 55%, 52%);
+}
+.kira{
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(219, 29%, 14%);
+}
+.kira img{
+  border: 3px solid hsl(0, 0%, 100%);
+}
+.kira .verified{
+  color: hsl(224, 10%, 45%);
+}
+.kira .testimony{
+  color: hsl(224, 10%, 45%);
+}
+@media screen and (min-width: 768px){
+  .daniel{
+    background-image: url("./images/bg-pattern-quotation.svg");
+    background-repeat: no-repeat;
+    background-position: /*top right 115px*/ right 115px top;;
+    grid-area: DC;
+    margin: 0;
+  }
+  .testimonial-cards{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(2,1fr);
+    grid-template-areas: 
+    "DC DC JW KW"
+    "JH PA PA KW";
+    gap: 30px 30px;
+  } 
+  .jonathan{
+    grid-area: JW;
+    margin: 0;
+  }
+  .kira{
+    grid-area: KW;
+    margin: 0;
+  }
+  .jeanette{
+    grid-area: JH;
+    margin: 0;
+  }
+  .patrick{
+    grid-area: PA;
+    margin: 0;
+  }
+  .profile-card{
+    width: 100%;
+  }
+}
